@@ -1,0 +1,11 @@
+Gene,Expression_Level,Translation_Efficiency,Sample_Type
+BRCA1,12.5,0.47,Tumor
+TP53,9.8,0.02,Healthy
+MYC,15.2,0.18,Healthy
+EGFR,22.4,0.33,Healthy
+KRAS,18.1,0.12,Tumor
+PIK3CA,14.7,0.66,Tumor
+TP63,11.3,0.20,Healthy
+FOXO3,13.6,0.08,Tumor
+BRAF,17.9,0.56,Healthy
+PTEN,10.2,0.26,Healthy

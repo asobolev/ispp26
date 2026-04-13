@@ -1,0 +1,11 @@
+ID: 101   Gene: BRCA1   Function: Tumor Suppressor
+ID: 102   Protein: TP53   Role: DNA Repair
+ID: 103   Gene: MYC   Function: Transcription Factor
+ID: 104   Pathway: Apoptosis   Enzyme: Caspase-3
+ID: 105   Gene: EGFR   Function: Cell Growth Regulation
+ID: 106   Protein: BCL2   Role: Apoptosis Inhibition
+ID: 107   Gene: KRAS   Function: Signal Transduction
+ID: 108   Gene: PIK3CA   Function: Cell Proliferation
+ID: 109   Metabolite: ATP   Function: Energy Carrier
+ID: 110   Gene: TP63   Function: Developmental Regulation
+ID: 111   Gene: FOXO3   Function: Longevity & Stress Resistance
